@@ -54,7 +54,7 @@ We have structured the scraper to be modular, respectful, and easy to use.
 
 ### 🔗 Ready to extract public data?
 
-[![Get Scraper](https://img.shields.io/badge/🔍_GET_SCRAPER-1877F2?style=for-the-badge&logoColor=white)](https://share.google/uQEOOHQMvpaBRmUSK)
+[![Get Scraper](https://img.shields.io/badge/🔍_GET_SCRAPER-1877F2?style=for-the-badge&logoColor=white)](https://share.google/mS97xbhB8vCEVWKB7)
 
 </div>
 
@@ -86,7 +86,7 @@ Once the script starts, it will display a live progress bar. When it finishes, y
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0C2D6B?style=for-the-badge&logoColor=white)](https://share.google/uQEOOHQMvpaBRmUSK)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0C2D6B?style=for-the-badge&logoColor=white)](https://share.google/mS97xbhB8vCEVWKB7)
 
 </div>
 
@@ -150,7 +150,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start scraping today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-3776AB?style=for-the-badge&logoColor=white)](https://share.google/uQEOOHQMvpaBRmUSK)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-3776AB?style=for-the-badge&logoColor=white)](https://share.google/mS97xbhB8vCEVWKB7)
 
 <sub>Crafted with precision and ❤️ by the Facebook Profile Scraper community</sub>
 
